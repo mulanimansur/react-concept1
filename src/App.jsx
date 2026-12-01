@@ -1,122 +1,143 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import Card from "./components/Card";
+import ProductCard from "./components/ProductCard";
+import StudentCard from "./components/StudentCard";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+      {/* Heading */}
+   
 
-      <div className="ticks"></div>
+      {/* Match Cards */}
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+{/* Match Cards */}
+<div className="container my-4 mt-5 ">
+  <h1>Welcome to concepts</h1>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+  <div className="match-container ">
+
+    <div className="card ">
+      <div className="card-body bg-dark text-white">
+        <h5>Todays Match NZ vs India</h5>
+        <p>India vs New Zealand cricket match.</p>
+        <button className="btn btn-primary">Read More</button>
+      </div>
+    </div>
+
+    <div className="card">
+      <div className="card-body bg-dark text-white">
+        <h5>Todays Match Sri vs Aus</h5>
+        <p>Sri Lanka vs Australia cricket match.</p>
+        <button className="btn btn-primary">Read More</button>
+      </div>
+    </div>
+
+    <div className="card">
+      <div className="card-body bg-dark text-white">
+        <h5>No Match Today</h5>
+        <p>Cards support images, text, links and more.</p>
+        <button className="btn btn-primary">Read More</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+      <hr />
+
+      {/* Student Details */}
+
+
+    <h2 className="text-center bg-danger my-4">Student Details</h2>
+
+<div className="container my-4">
+  <div className="student-container">
+
+    {/* Student 1 */}
+    <div className="card p-3 m-2 shadow">
+      <div className="card-body">
+        <h5 className="card-title">Neha Marathe</h5>
+        <p className="card-text">Course: MERN STACK</p>
+        <p className="text-primary">Duration: 7 Months</p>
+        <span className="badge bg-success">Active</span>
+      </div>
+    </div>
+
+    {/* Student 2 */}
+    <div className="card p-3 m-2 shadow">
+      <div className="card-body">
+        <h5 className="card-title">Aniket Shirke</h5>
+        <p className="card-text">Course: Data Analytics</p>
+        <p className="text-primary">Duration: 8 Months</p>
+        <span className="badge bg-success">Active</span>
+      </div>
+    </div>
+
+    {/* Student 3 */}
+    <div className="card p-3 m-2 shadow">
+      <div className="card-body">
+        <h5 className="card-title">Ananya Nikam</h5>
+        <p className="card-text">Course: Cyber Security</p>
+        <p className="text-primary">Duration: 5 Months</p>
+        <span className="badge bg-success">Active</span>
+      </div>
+    </div>
+
+    {/* Student 4 */}
+    <div className="card p-3 m-2 shadow">
+      <div className="card-body">
+        <h5 className="card-title">Saloni Bhat</h5>
+        <p className="card-text">Course: Java Full Stack</p>
+        <p className="text-primary">Duration: 6 Months</p>
+        <span className="badge bg-success">Active</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+      <hr />
+
+      {/* Product Cards */}
+      <h2 className="text-center my-4">Our Products</h2>
+
+      <div className="container my-4">
+        <div className="row g-3">
+
+          <div className="col-md-4">
+            <ProductCard
+              image="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+              title="Nike Shoes"
+              price="2999"
+              description="Stylish and comfortable shoes."
+            />
+          </div>
+
+          <div className="col-md-4">
+            <ProductCard
+              image="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+              title="Smart Watch"
+              price="1999"
+              description="Modern smart watch."
+            />
+          </div>
+
+          <div className="col-md-4">
+            <ProductCard
+              image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+              title="Headphones"
+              price="1499"
+              description="Enjoy your favourite music."
+            />
+          </div>
+
+        </div>
+      </div>
+
     </>
-  )
+  );
 }
 
-export default App
+export default App;
